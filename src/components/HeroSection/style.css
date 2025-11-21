@@ -1,0 +1,22 @@
+.HeroSection{
+    width: 50%;
+    /* background-color: #00ffff; */
+}
+.HeroSection h2{
+    font-size: 50px;
+}
+.HeroSection p{
+    font-size: 18px;
+}
+.HeroSection button{
+    height: 40px ;
+    background-color:  rgb(60, 235, 235);
+    border-radius: 16px ;
+    border: none;
+    margin-top: 20px;
+}
+
+.HeroSectionImage{
+    height: 100px;
+    width: 100ox;
+}

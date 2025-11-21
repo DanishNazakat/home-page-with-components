@@ -1,0 +1,29 @@
+.navbar{
+    height: 100px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 10px 5px 5px rgba(190, 189, 189, 0.595);
+}
+.navbar img{
+    height: 100px;
+}
+
+.navbar ul {
+    display: flex;
+    gap:    20px;
+    list-style: none;
+}
+.navbar ul li:hover{
+    text-shadow: 2px 2px 1px rgba(60, 235, 235,0.5);
+}
+.navbar button{
+    height: 40px ;
+    width: 70px;
+    border-radius: 16px;
+    background-color: rgb(60, 235, 235);
+    color: white;
+    border: none;
+}
