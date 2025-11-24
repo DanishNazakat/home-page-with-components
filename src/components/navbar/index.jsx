@@ -2,6 +2,7 @@
 import React from 'react'
 import "./style.css"
 import logo from './images/logo.svg';
+import Button from '../button';
 
 
 export default function Navbar() {
@@ -14,7 +15,7 @@ export default function Navbar() {
             <li>Contact</li>
             <li>Services</li>
         </ul>
-        <button>Login</button>
+        <Button name="LogIn" />
     </div>
 
   )

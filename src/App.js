@@ -3,14 +3,14 @@ import React from 'react';
 import './App.css';
 import Navbar from './components/navbar';
 import HeroSection from './components/HeroSection';
+import Footer from './components/HeroSection/footer';
 function App() {
   return (
     <div>
       <Navbar />
       <div className='main'>
       <HeroSection />
-
-      <h1>Hello world</h1>
+      <Footer />
       </div>
     </div>
   );

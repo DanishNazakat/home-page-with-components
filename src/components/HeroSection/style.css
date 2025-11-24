@@ -1,6 +1,14 @@
 .HeroSection{
-    width: 50%;
+    /* width: 50%; */
     /* background-color: #00ffff; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* background-color: aqua;  */
+    margin-top: 50px;
+}
+.HeroSectionText{
+    width: 30%;
 }
 .HeroSection h2{
     font-size: 50px;
@@ -15,8 +23,11 @@
     border: none;
     margin-top: 20px;
 }
-
-.HeroSectionImage{
+/*  */
+/* .HeroSectionImage{
     height: 100px;
     width: 100ox;
-}
+} */
+ .HeroSectionImage img{
+    height: 200px;
+ }
